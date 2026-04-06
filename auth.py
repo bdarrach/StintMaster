@@ -14,7 +14,7 @@ from http.server import HTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlparse, parse_qs
 
 CALLBACK_PORT = 9876
-AUTH_URL = "https://698f3994d29a1e7a9aa0bb02.base44.app/desktop-auth?port={port}"
+AUTH_URL = "https://tars-app-75fc2f14.base44.app/desktop-auth?port={port}"
 EXCHANGE_URL = "https://app.base44.com/api/apps/698f3994d29a1e7a9aa0bb02/functions/exchangeDesktopToken"
 CONFIG_FILE = os.path.join(os.path.dirname(__file__), "config.json")
 
